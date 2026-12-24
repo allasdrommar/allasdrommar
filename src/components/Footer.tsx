@@ -36,11 +36,11 @@ export default function Footer() {
               ))}
             </ul>
             <div className="footer__documents" aria-label="Dokument">
-              <a href="/integritetspolicy.pdf" target="_blank" rel="noopener noreferrer">
+              <a href={`${import.meta.env.BASE_URL}integritetspolicy.pdf`} target="_blank" rel="noopener noreferrer">
                 Integritetspolicy
               </a>
               <span aria-hidden="true">|</span>
-              <a href="/stadgar.pdf" target="_blank" rel="noopener noreferrer">
+              <a href={`${import.meta.env.BASE_URL}stadgar.pdf`} target="_blank" rel="noopener noreferrer">
                 Stadgar
               </a>
             </div>
